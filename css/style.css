@@ -118,3 +118,21 @@ nav a:hover {
     color: #111827;
     margin-bottom: 40px;
 }
+.sobre {
+    background-color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.sobre h2 {
+    color: #111827;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.6;
+    font-size: 18px;
+}
