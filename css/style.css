@@ -31,7 +31,7 @@ nav a:hover {
     color: #F59E0B;
 }
 .logo p {
-    font-size: 14px;
+    font-size: 0.875rem;
     color: #d1d5db;
 }
 .banner {
@@ -44,12 +44,12 @@ nav a:hover {
 }
 
 .banner h2 {
-    font-size: 42px;
+    font-size: 2.625rem;
     margin-bottom: 20px;
 }
 
 .banner p {
-    font-size: 20px;
+    font-size: 1.25rem;
     margin-bottom: 30px;
 }
 
@@ -65,7 +65,7 @@ nav a:hover {
 
     cursor: pointer;
 
-    font-size: 16px;
+    font-size: 1rem;
     font-weight: bold;
 }
 
@@ -78,7 +78,7 @@ nav a:hover {
 }
 
 .produtos h2 {
-    font-size: 32px;
+    font-size: 2rem;
     color: #111827;
     margin-bottom: 40px;
 }
@@ -134,7 +134,7 @@ nav a:hover {
     max-width: 800px;
     margin: auto;
     line-height: 1.6;
-    font-size: 18px;
+    font-size: 1.125rem;
 }
 .contato {
     padding: 80px 20px;
@@ -520,4 +520,8 @@ label {
 
 .dark label {
     color: white;
+}
+
+.dark .card h3 {
+    color: #C4B5FD;
 }

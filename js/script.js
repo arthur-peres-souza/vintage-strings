@@ -25,7 +25,7 @@ function aumentarFonte() {
     tamanhoFonte += 2;
     porcentagem += 10;
 
-    document.body.style.fontSize = tamanhoFonte + "px";
+    document.documentElement.style.fontSize = tamanhoFonte + "px";
 
     document.getElementById("zoom").innerHTML =
         porcentagem + "%";
@@ -38,8 +38,8 @@ function diminuirFonte() {
     tamanhoFonte -= 2;
     porcentagem -= 10;
 
-    document.body.style.fontSize = tamanhoFonte + "px";
-
+    document.documentElement.style.fontSize = tamanhoFonte + "px";
+    
     document.getElementById("zoom").innerHTML =
         porcentagem + "%";
 }
