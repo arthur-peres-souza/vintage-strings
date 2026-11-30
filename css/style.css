@@ -192,9 +192,74 @@ nav a:hover {
     background-color: #6d28d9;
 }
 
+.login {
+    max-width: 500px;
+    margin: 100px auto;
+
+    background-color: white;
+
+    padding: 40px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    text-align: center;
+}
+
+.login h2 {
+    color: #7C3AED;
+    margin-bottom: 30px;
+}
+
+.login form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login input {
+    padding: 15px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+.login button {
+    background-color: #7C3AED;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+.login button:hover {
+    background-color: #6D28D9;
+}
+
+.login a {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    text-decoration: none;
+
+    color: #111827;
+
+    font-weight: bold;
+}
+
 footer {
     background-color: #111827;
-
     color: white;
 
     text-align: center;
@@ -208,4 +273,8 @@ footer h3 {
 
 footer p {
     margin: 5px;
+}
+
+html {
+    scroll-behavior: smooth;
 }
