@@ -481,9 +481,11 @@ nav button {
     text-align: center;
 }
 
+.area-pausa {
+    margin-top: 15px;
+}
+
 #pausa {
-    display: block;
-    margin: 15px auto 0;
     background-color: #7C3AED;
     color: white;
     border: none;
