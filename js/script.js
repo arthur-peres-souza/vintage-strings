@@ -1,0 +1,82 @@
+function alternarTema() {
+
+    document.body.classList.toggle("dark");
+
+    let botao = document.getElementById("tema");
+
+    if (document.body.classList.contains("dark")) {
+
+        botao.innerHTML = "🌙";
+
+    } else {
+
+        botao.innerHTML = "☀️";
+
+    }
+}
+
+let tamanhoFonte = 16;
+let porcentagem = 100;
+
+function aumentarFonte() {
+
+    if (porcentagem >= 200) return;
+
+    tamanhoFonte += 2;
+    porcentagem += 10;
+
+    document.body.style.fontSize = tamanhoFonte + "px";
+
+    document.getElementById("zoom").innerHTML =
+        porcentagem + "%";
+}
+
+function diminuirFonte() {
+
+    if (porcentagem <= 60) return;
+
+    tamanhoFonte -= 2;
+    porcentagem -= 10;
+
+    document.body.style.fontSize = tamanhoFonte + "px";
+
+    document.getElementById("zoom").innerHTML =
+        porcentagem + "%";
+}
+
+const itens = [
+    { imagem: "img/guitarra.jpg", link: "produtos/guitarra-tagima.html", alt: "Guitarra Tagima preta" },
+    { imagem: "img/violao.jpg",   link: "produtos/violao.html",          alt: "Violão acústico" },
+    { imagem: "img/baixo.jpg",    link: "produtos/baixo.html",           alt: "Baixo elétrico preto" }
+];
+
+let indice = 0;
+let pausado = false;
+
+function trocarImagem() {
+
+    if (pausado) return;
+
+    indice++;
+
+    if (indice >= itens.length) {
+        indice = 0;
+    }
+
+    document.getElementById("imagem-carrossel").src = itens[indice].imagem;
+    document.getElementById("imagem-carrossel").alt = itens[indice].alt;
+    document.getElementById("link-carrossel").href = itens[indice].link;
+}
+
+function pausar() {
+
+    pausado = !pausado;
+
+    if (pausado) {
+        document.getElementById("pausa").innerHTML = "▶ Continuar";
+    } else {
+        document.getElementById("pausa").innerHTML = "⏸ Pausar";
+    }
+}
+
+setInterval(trocarImagem, 3000);

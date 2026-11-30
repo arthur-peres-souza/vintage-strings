@@ -21,9 +21,18 @@
     <a href="#acessorios">Acessórios</a>
     <a href="#contato">Contato</a>
     <a href="login.html">Login</a>
+
+    <button onclick="aumentarFonte()">A+</button>
+
+    <button onclick="diminuirFonte()">A-</button>
+
+    <span id="zoom">100%</span>
+
+    <button id="tema" onclick="alternarTema()">☀️</button>
 </nav>
     </header>
-    <section class="banner">
+
+<section class="banner">
 
     <h2>Encontre seu próximo instrumento</h2>
 
@@ -36,7 +45,22 @@
         <button>Explorar Produtos</button>
     </a>
 
-    </section>
+</section>
+
+<section class="carrossel">
+
+    <a id="link-carrossel" href="produtos/guitarra-tagima.html">
+        <img id="imagem-carrossel" src="img/guitarra.jpg" alt="Guitarra Tagima preta">
+    </a>
+
+    <button id="pausa" onclick="pausar()">⏸ Pausar</button>
+
+    <p class="legenda-carrossel">
+        Clique na imagem para conhecer o instrumento destacado.
+    </p>
+
+</section>
+
 <section class="produtos" id="instrumentos">
 
     <h2>Instrumentos em Destaque</h2>
@@ -45,27 +69,27 @@
 
         <div class="card">
             <h3>🎸 Guitarras</h3>
-            <p>Modelos para iniciantes e profissionais.</p>
+            <p>Tagima, Fender e Gibson.</p>
         </div>
 
         <div class="card">
             <h3>🎵 Violões</h3>
-            <p>Acústicos e elétricos para todos os estilos.</p>
+            <p>Yamaha, Tagima e Takamine.</p>
         </div>
 
         <div class="card">
             <h3>🎸 Baixos</h3>
-            <p>Equipamentos para groove e performance.</p>
+            <p>Tagima, Fender e Yamaha.</p>
         </div>
 
         <div class="card">
             <h3>🎹 Teclados</h3>
-            <p>Recursos modernos para estudo e apresentações.</p>
+            <p>Roland, Yamaha e Casio.</p>
         </div>
 
         <div class="card">
             <h3>🥁 Baterias</h3>
-            <p>Kits completos para diversos níveis musicais.</p>
+            <p>Pearl, Nagano e Mapex.</p>
         </div>
 
     </div>
@@ -80,42 +104,42 @@
 
         <div class="card">
             <h3>🎸 Palhetas</h3>
-            <p>Diversos modelos para todos os estilos.</p>
+            <p>Dunlop, Fender e Ernie Ball.</p>
         </div>
 
         <div class="card">
             <h3>🎸 Correias</h3>
-            <p>Conforto e segurança para apresentações.</p>
+            <p>Basso, Fender e Levy's.</p>
         </div>
 
         <div class="card">
             <h3>🎵 Cordas</h3>
-            <p>Reposição para guitarras, baixos e violões.</p>
+            <p>D'Addario, Elixir e SG.</p>
         </div>
 
         <div class="card">
             <h3>🎛️ Pedais</h3>
-            <p>Efeitos para personalizar seu som.</p>
+            <p>Boss, MXR e Tube Screamer.</p>
         </div>
 
         <div class="card">
             <h3>🎛️ Pedaleiras</h3>
-            <p>Múltiplos efeitos em um só equipamento.</p>
+            <p>Zoom, Boss e Line 6.</p>
         </div>
 
         <div class="card">
             <h3>🥁 Baquetas</h3>
-            <p>Modelos para estudo e apresentações.</p>
+            <p>Vic Firth, Liverpool e ProMark.</p>
         </div>
 
         <div class="card">
             <h3>🔊 Amplificadores</h3>
-            <p>Potência e qualidade sonora.</p>
+            <p>Marshall, Fender e Meteoro.</p>
         </div>
 
         <div class="card">
             <h3>🔊 Caixas de Som</h3>
-            <p>Perfeitas para ensaios e eventos.</p>
+            <p>JBL, Yamaha e Mackie.</p>
         </div>
 
     </div>
@@ -127,10 +151,11 @@
     <h2>Sobre a Vintage Strings</h2>
 
     <p>
-        A Vintage Strings é uma loja especializada em instrumentos musicais
-        e acessórios para músicos iniciantes, estudantes e profissionais.
-        Nosso objetivo é oferecer produtos de qualidade e proporcionar uma
-        experiência de navegação simples, moderna e agradável para todos os usuários.
+        A Vintage Strings foi criada como um projeto voltado para músicos e
+        apaixonados por instrumentos musicais. A loja reúne guitarras, violões,
+        baixos, teclados, baterias e acessórios em um ambiente organizado e de
+        fácil navegação. O desenvolvimento do site utilizou HTML, CSS e JavaScript,
+        aplicando conceitos de acessibilidade, usabilidade e experiência do usuário.
     </p>
 
 </section>
