@@ -22,13 +22,13 @@
     <a href="#contato">Contato</a>
     <a href="login.html">Login</a>
 
-    <button onclick="aumentarFonte()">A+</button>
+    <button onclick="aumentarFonte()" aria-label="Aumentar fonte">A+</button>
 
-    <button onclick="diminuirFonte()">A-</button>
+    <button onclick="diminuirFonte()" aria-label="Diminuir fonte">A-</button>
 
     <span id="zoom">100%</span>
 
-    <button id="tema" onclick="alternarTema()">☀️</button>
+    <button id="tema" onclick="alternarTema()" aria-label="Alternar modo claro e escuro">☀️</button>
 </nav>
     </header>
 
@@ -58,6 +58,14 @@
     <p class="legenda-carrossel">
         Clique na imagem para conhecer o instrumento destacado.
     </p>
+
+</section>
+
+<section class="busca">
+
+    <label for="busca">Buscar produtos</label>
+
+    <input type="search" id="busca" placeholder="Digite o nome de um instrumento ou marca" oninput="buscar()">
 
 </section>
 
@@ -166,15 +174,19 @@
 
     <form>
 
-        <input type="text" placeholder="Digite seu nome">
+    <label for="nome">Nome</label>
+    <input type="text" id="nome" placeholder="Digite seu nome">
 
-        <input type="email" placeholder="Digite seu e-mail">
+    <label for="email">E-mail</label>
+    <input type="email" id="email" placeholder="Digite seu e-mail">
 
-        <input type="text" placeholder="Assunto">
+    <label for="assunto">Assunto</label>
+    <input type="text" id="assunto" placeholder="Assunto">
 
-        <textarea placeholder="Digite sua mensagem"></textarea>
+    <label for="mensagem">Mensagem</label>
+    <textarea id="mensagem" placeholder="Digite sua mensagem"></textarea>
 
-        <button type="submit">Enviar</button>
+    <button type="submit">Enviar</button>
 
     </form>
 

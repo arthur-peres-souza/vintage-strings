@@ -80,3 +80,19 @@ function pausar() {
 }
 
 setInterval(trocarImagem, 3000);
+
+function buscar() {
+
+    let texto = document.getElementById("busca").value.toLowerCase();
+
+    let cards = document.querySelectorAll(".card");
+
+    for (let i = 0; i < cards.length; i++) {
+
+        if (cards[i].textContent.toLowerCase().includes(texto)) {
+            cards[i].style.display = "block";
+        } else {
+            cards[i].style.display = "none";
+        }
+    }
+}

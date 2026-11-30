@@ -482,11 +482,42 @@ nav button {
 }
 
 #pausa {
-    margin-top: 15px;
+    display: block;
+    margin: 15px auto 0;
     background-color: #7C3AED;
     color: white;
     border: none;
     border-radius: 5px;
     padding: 8px 16px;
     cursor: pointer;
+}
+
+.busca {
+    text-align: center;
+    padding: 20px;
+}
+
+.busca label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.busca input {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+label {
+    text-align: left;
+    font-weight: bold;
+}
+
+.dark label {
+    color: white;
 }
