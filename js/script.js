@@ -39,15 +39,15 @@ function diminuirFonte() {
     porcentagem -= 10;
 
     document.documentElement.style.fontSize = tamanhoFonte + "px";
-    
+
     document.getElementById("zoom").innerHTML =
         porcentagem + "%";
 }
 
 const itens = [
     { imagem: "img/guitarra.jpg", link: "produtos/guitarra-tagima.html", alt: "Guitarra Tagima preta" },
-    { imagem: "img/violao.jpg",   link: "produtos/violao.html",          alt: "Violão acústico" },
-    { imagem: "img/baixo.jpg",    link: "produtos/baixo.html",           alt: "Baixo elétrico preto" }
+    { imagem: "img/violao.jpg",   link: "produtos/violao-takamine.html", alt: "Violão Takamine natural" },
+    { imagem: "img/baixo.jpg",    link: "produtos/baixo-fender.html",    alt: "Baixo Fender preto" }
 ];
 
 let indice = 0;
