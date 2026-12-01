@@ -49,9 +49,17 @@
 
 <section class="carrossel">
 
-    <a id="link-carrossel" href="produtos/guitarra-tagima.html">
-        <img id="imagem-carrossel" src="img/guitarra.jpg" alt="Guitarra Tagima preta">
-    </a>
+    <div class="caixa-carrossel">
+
+        <button class="seta seta-esquerda" onclick="anterior()" aria-label="Imagem anterior">‹</button>
+
+        <a id="link-carrossel" href="produtos/guitarra-tagima.html">
+            <img id="imagem-carrossel" src="img/guitarra.jpg" alt="Guitarra Tagima preta">
+        </a>
+
+        <button class="seta seta-direita" onclick="proximo()" aria-label="Próxima imagem">›</button>
+
+    </div>
 
     <div class="area-pausa">
         <button id="pausa" onclick="pausar()">⏸ Pausar</button>

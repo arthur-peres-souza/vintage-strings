@@ -53,9 +53,13 @@ const itens = [
 let indice = 0;
 let pausado = false;
 
-function trocarImagem() {
+function mostrarItem() {
+    document.getElementById("imagem-carrossel").src = itens[indice].imagem;
+    document.getElementById("imagem-carrossel").alt = itens[indice].alt;
+    document.getElementById("link-carrossel").href = itens[indice].link;
+}
 
-    if (pausado) return;
+function proximo() {
 
     indice++;
 
@@ -63,9 +67,25 @@ function trocarImagem() {
         indice = 0;
     }
 
-    document.getElementById("imagem-carrossel").src = itens[indice].imagem;
-    document.getElementById("imagem-carrossel").alt = itens[indice].alt;
-    document.getElementById("link-carrossel").href = itens[indice].link;
+    mostrarItem();
+}
+
+function anterior() {
+
+    indice--;
+
+    if (indice < 0) {
+        indice = itens.length - 1;
+    }
+
+    mostrarItem();
+}
+
+function trocarImagem() {
+
+    if (pausado) return;
+
+    proximo();
 }
 
 function pausar() {

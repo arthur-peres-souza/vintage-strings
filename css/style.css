@@ -364,9 +364,9 @@ nav button {
 }
 
 .carrossel img {
-    width: 80%;
+    display: block;
 
-    max-width: 900px;
+    width: 100%;
 
     height: 450px;
 
@@ -485,13 +485,15 @@ nav button {
     margin-top: 15px;
 }
 
-#pausa {
+.area-pausa button {
     background-color: #7C3AED;
     color: white;
     border: none;
     border-radius: 5px;
     padding: 8px 16px;
+    margin: 0 5px;
     cursor: pointer;
+    font-size: 1rem;
 }
 
 .busca {
@@ -526,4 +528,43 @@ label {
 
 .dark .card h3 {
     color: #C4B5FD;
+}
+
+.caixa-carrossel {
+    position: relative;
+    width: 80%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.seta {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 40px;
+    height: 40px;
+
+    background-color: rgba(17, 24, 39, 0.6);
+    backdrop-filter: blur(4px);
+
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.seta:hover {
+    background-color: rgba(17, 24, 39, 0.85);
+}
+
+.seta-esquerda {
+    left: 10px;
+}
+
+.seta-direita {
+    right: 10px;
 }
