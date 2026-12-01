@@ -160,7 +160,7 @@ nav a:hover {
 .contato textarea {
     padding: 15px;
 
-    border: 1px solid #ccc;
+    border: 1px solid #6B7280;
 
     border-radius: 5px;
 
@@ -418,7 +418,7 @@ nav button {
 
     padding: 12px 20px;
 
-    background-color: rgba(17, 24, 39, 0.6);
+    background-color: rgba(17, 24, 39, 0.7);
 
     color: white;
 
@@ -639,4 +639,28 @@ header {
 
 .dark nav button {
     color: white;
+}
+
+.dark ::placeholder {
+    color: #D1D5DB;
+}
+
+.dark input,
+.dark textarea {
+    border-color: #9CA3AF;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #7C3AED;
+    outline-offset: 2px;
+}
+
+.dark a:focus-visible,
+.dark button:focus-visible,
+.dark input:focus-visible,
+.dark textarea:focus-visible {
+    outline-color: #C4B5FD;
 }
