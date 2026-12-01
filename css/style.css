@@ -685,3 +685,13 @@ a.card {
 .dark .ver-detalhes {
     color: #C4B5FD;
 }
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
