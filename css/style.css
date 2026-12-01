@@ -664,3 +664,24 @@ textarea:focus-visible {
 .dark textarea:focus-visible {
     outline-color: #C4B5FD;
 }
+
+a.card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.modelo {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.ver-detalhes {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #6D28D9;
+}
+
+.dark .ver-detalhes {
+    color: #C4B5FD;
+}
