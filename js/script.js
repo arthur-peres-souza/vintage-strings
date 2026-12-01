@@ -117,5 +117,9 @@ function abrirPainel() {
 
     let painel = document.getElementById("painel-acessibilidade");
 
-    painel.hidden = !painel.hidden;
+    if (painel.hidden) {
+        painel.hidden = false;
+    } else {
+        painel.hidden = true;
+    }
 }
