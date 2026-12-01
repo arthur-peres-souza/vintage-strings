@@ -5,13 +5,9 @@ function alternarTema() {
     let botao = document.getElementById("tema");
 
     if (document.body.classList.contains("dark")) {
-
-        botao.innerHTML = "🌙";
-
+        botao.innerHTML = "Modo claro";
     } else {
-
-        botao.innerHTML = "☀️";
-
+        botao.innerHTML = "Modo escuro";
     }
 }
 
@@ -115,4 +111,11 @@ function buscar() {
             cards[i].style.display = "none";
         }
     }
+}
+
+function abrirPainel() {
+
+    let painel = document.getElementById("painel-acessibilidade");
+
+    painel.hidden = !painel.hidden;
 }

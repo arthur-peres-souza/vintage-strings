@@ -11,7 +11,7 @@
 <body>
     <header>
     <div class="logo">
-    <h1>🎸 Vintage Strings</h1>
+    <h1>Vintage Strings</h1>
     <p>Sua loja de instrumentos musicais</p>
     </div>
 
@@ -22,14 +22,24 @@
     <a href="#contato">Contato</a>
     <a href="login.html">Login</a>
 
+        <button id="botao-acessibilidade" onclick="abrirPainel()">Acessibilidade</button>
+
+</nav>
+
+<div id="painel-acessibilidade" class="painel" hidden>
+
+    <h2>Acessibilidade</h2>
+
+    <p>Tamanho da fonte</p>
+    <button onclick="diminuirFonte()" aria-label="Diminuir fonte">A-</button>
+    <span id="zoom">100%</span>
     <button onclick="aumentarFonte()" aria-label="Aumentar fonte">A+</button>
 
-    <button onclick="diminuirFonte()" aria-label="Diminuir fonte">A-</button>
+    <p>Tema</p>
+    <button id="tema" onclick="alternarTema()">Modo escuro</button>
 
-    <span id="zoom">100%</span>
+</div>
 
-    <button id="tema" onclick="alternarTema()" aria-label="Alternar modo claro e escuro">☀️</button>
-</nav>
     </header>
 
 <section class="banner">
